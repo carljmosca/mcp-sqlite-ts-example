@@ -10,10 +10,11 @@ This project demonstrates a minimal [Model Context Protocol (MCP)](https://model
 ---
 
 
+
 ## Features
 
-- **Addition Tool**: Add two numbers via the MCP protocol.
-- **Greeting Resource**: Generate a dynamic greeting for any name.
+- **Products by Category Tool**: Retrieve products by category via the MCP protocol.
+- **Products by Price Range Tool**: Retrieve products by price range via the MCP protocol.
 - **Streamable HTTP Transport**: Uses the recommended HTTP transport for MCP.
 - **Express.js Integration**: Easily extensible and familiar web server setup.
 - **SQLite Integration**: (Modification) This version is designed to demonstrate SQLite usage with MCP (details in `server.ts`).
@@ -80,11 +81,8 @@ npx @modelcontextprotocol/inspector
 
 
 
-### Tools
 
-- **add**: Adds two numbers.
-  - **Input:** `{ "a": number, "b": number }`
-  - **Output:** `{ "result": number }`
+### Tools
 
 - **productsByCategory**: Get all products in a given category.
   - **Input:** `{ "category": string }`
@@ -106,10 +104,10 @@ Where `Product` is:
 ```
 
 
+
 ### Resources
 
-- **greeting://{name}**: Returns a greeting for the given name.
-  - **Example:** `greeting://Alice` → `Hello, Alice!`
+Currently, there are no custom resources exposed by this server. The only registered resource is `schema://main`, which returns the SQLite database schema.
 
 ---
 
